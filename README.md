@@ -2,6 +2,8 @@
 
 Turn your REAPER track colors into a live RGB light strip. 8 modes, 10 color presets, one click.
 
+![demo](demo.gif)
+
 ## Modes
 
 Flow · Breath · Beat · Sparkle · Wave · Gradient · Scan · Audio
